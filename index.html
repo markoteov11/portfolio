@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marko Teov — Web Developer</title>
+<meta name="description" content="Marko Teov — a web developer based in North Macedonia building fast, clean, responsive websites and web apps for businesses ready to grow online.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- ============================= NAV ============================= -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark">MT</span>
+      Marko Teov
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-primary nav-cta">Start a Project</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg id="iconMenu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        <svg id="iconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================= HERO ============================= -->
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">// frontend & full-stack developer — north macedonia</span>
+      <h1>I build clean, modern websites that help businesses <span class="accent-word">grow online</span>.</h1>
+      <p class="lead">Hi, I'm Marko — a self-taught developer who enjoys solving problems other people give up on. I design and build fast, responsive sites and web apps using whatever stack the project actually needs.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="trust-strip">
+        <span class="trust-item"><span class="dot-live"></span> Available for freelance work</span>
+        <span class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20 15 15 0 010-20z"/></svg>
+          Macedonian & English
+        </span>
+        <span class="trust-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+          Usually replies within a day
+        </span>
+      </div>
+    </div>
+
+    <div class="code-window">
+      <div class="code-window-bar">
+        <span></span><span></span><span></span>
+        <span class="code-window-title">project.js</span>
+      </div>
+      <pre><span class="cw-kw">function</span> <span class="cw-fn">buildYourSite</span>() {
+  <span class="cw-kw">return</span> {
+    <span class="cw-prop">design</span>: <span class="cw-str">"modern"</span>,
+    <span class="cw-prop">code</span>: <span class="cw-str">"clean"</span>,
+    <span class="cw-prop">responsive</span>: <span class="cw-str">true</span>,
+    <span class="cw-prop">delivery</span>: <span class="cw-str">"on time"</span>
+  };
+}
+
+<span class="cw-com">// let's build yours next</span>
+<span class="cw-fn">buildYourSite</span>();</pre>
+    </div>
+  </div>
+</header>
+
+<!-- ============================= ABOUT ============================= -->
+<section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-visual">
+      <div class="about-avatar">MT</div>
+      <div class="stat-row">
+        <div class="stat-chip"><span class="num">3–4</span><span class="label">Years Building on the Web</span></div>
+        <div class="stat-chip"><span class="num">MK / EN</span><span class="label">Languages Spoken</span></div>
+        <div class="stat-chip"><span class="num">∞</span><span class="label">Willingness to Learn New Tools</span></div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">// about</span>
+      <h2>A developer who figures things out.</h2>
+      <div class="about-copy">
+        <p>I got into programming the way a lot of developers do — through curiosity about video games and how computers actually work. That curiosity led me to C++ first, before I found my real home in web development, where I've spent the last <strong>3–4 years</strong> building, breaking, and rebuilding projects to understand how the web really works.</p>
+        <p>What I bring to a project isn't a fixed list of buzzwords — it's the ability to <strong>figure things out</strong>. I'm confident with HTML, CSS, JavaScript, React, PHP, and SQL, and when a project calls for something outside that list, I pick it up quickly rather than turning the work down.</p>
+        <p>I'm based in <strong>North Macedonia</strong> and work fluently in both Macedonian and English, so I'm just as comfortable collaborating with local businesses as I am with clients across Europe and beyond. I'm currently open for freelance projects and ready to take on new work.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SKILLS ============================= -->
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">// skills</span>
+      <h2>Tools I build with</h2>
+      <p>A flexible toolkit, used deliberately — and expanded whenever a project calls for something new.</p>
+    </div>
+    <div class="skills-cols">
+      <div class="skill-card">
+        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></span>Core Web</h3>
+        <div class="pill-row">
+          <span class="pill">HTML5</span>
+          <span class="pill">CSS3</span>
+          <span class="pill">JavaScript (ES6+)</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>Frameworks</h3>
+        <div class="pill-row">
+          <span class="pill">React</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h3><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg></span>Backend & Data</h3>
+        <div class="pill-row">
+          <span class="pill">PHP</span>
+          <span class="pill">SQL</span>
+        </div>
+      </div>
+    </div>
+    <p class="skills-note">Technology is a means, not the goal — I adapt my stack to whatever gets your project built right, not just to what I already know.</p>
+  </div>
+</section>
+
+<!-- ============================= WORK ============================= -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">// selected work</span>
+      <h2>A few things I've built</h2>
+      <p>A mix of real client work and self-directed concept projects, each one built to demonstrate practical, working skills across different kinds of websites.</p>
+    </div>
+    <div class="work-grid">
+
+      <div class="work-card">
+        <div class="work-thumb work-thumb-4">
+          <span class="work-badge live">Live Client Project</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12l1.6-4.8A2 2 0 018.5 5.8h7a2 2 0 011.9 1.4L19 12"/><rect x="3" y="12" width="18" height="5.6" rx="1.4"/><circle cx="7.5" cy="18.6" r="1.6"/><circle cx="16.5" cy="18.6" r="1.6"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Avtoskola DENS</h3>
+          <p>A live website for a driving school in Veles, North Macedonia, with a filterable vehicle fleet gallery by license category, an online lesson registration form, and a voucher gift-ordering system.</p>
+          <div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="https://avtoskoladens.com/" class="work-link" target="_blank" rel="noopener">Visit Live Site <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-thumb work-thumb-1">
+          <span class="work-badge">Case Study</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 2v7c0 1.1.9 2 2 2h0a2 2 0 002-2V2M3 6h4M11 2v20M16 2c-2 2-2 5-2 8 0 1.1.9 2 2 2s2-.9 2-2c0-3 0-6-2-8z"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Bistro Lumen</h3>
+          <p>A fully responsive restaurant website with an animated menu, smooth scroll interactions, and a reservation form with live input validation.</p>
+          <div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="projects/restaurant/project-restaurant.html" class="work-link">View Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-thumb work-thumb-2">
+          <span class="work-badge">Case Study</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6h15l-1.5 9h-12z"/><path d="M3 3h3l1 3"/><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Verve Storefront</h3>
+          <p>A front-end e-commerce experience with live category filtering, a dynamic product grid, and an interactive shopping cart.</p>
+          <div class="work-tags"><span>React</span><span>JavaScript</span><span>CSS</span></div>
+          <a href="projects/shop/project-shop.html" class="work-link">View Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-thumb work-thumb-3">
+          <span class="work-badge">Case Study</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>
+        </div>
+        <div class="work-body">
+          <h3>Flowstack</h3>
+          <p>A conversion-focused SaaS landing page for a fictional product, with pricing tiers, an FAQ accordion, and a signup flow.</p>
+          <div class="work-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="projects/saas/project-saas.html" class="work-link">View Live Demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================= WHY ============================= -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">// why work with me</span>
+      <h2>What you actually get</h2>
+      <p>Less about tools, more about how the work happens.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <span class="why-num">01</span>
+        <h3>I figure it out</h3>
+        <p>If I don't know how to do something yet, I learn it — your project doesn't stall because of a gap in my toolkit.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-num">02</span>
+        <h3>Clean, readable code</h3>
+        <p>Code that's easy to read, extend, and hand off to another developer later — never a black box.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-num">03</span>
+        <h3>Clear communication</h3>
+        <p>Regular updates, in English or Macedonian, with no unnecessary jargon along the way.</p>
+      </div>
+      <div class="why-card">
+        <span class="why-num">04</span>
+        <h3>Built to scale with you</h3>
+        <p>Responsive, fast-loading, and structured cleanly so it can grow as your business does.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT ============================= -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">// get in touch</span>
+      <h2>Let's build something worth showing off.</h2>
+      <p>Tell me a bit about your project below — I read every message myself and usually reply within a day.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <!-- honeypot field to catch spam bots -->
+        <input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off">
+        <input type="hidden" name="_subject" value="New project inquiry from portfolio site">
+
+        <div class="field-row">
+          <div class="field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+          </div>
+          <div class="field">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="projectType">Project Type</label>
+          <select id="projectType" name="project_type">
+            <option>New Website</option>
+            <option>Web Application</option>
+            <option>E-commerce Store</option>
+            <option>Redesign / Update to Existing Site</option>
+            <option>Something Else</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about what you're looking to build, and any timeline you have in mind." required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-block" id="submitBtn">Send Message</button>
+        <p class="form-note">By sending this, you agree to be contacted back at the email you provided. No spam, ever.</p>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+
+      <div class="contact-info">
+        <div class="info-card">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg></span>
+          <div>
+            <span class="label">Email</span>
+            <a href="mailto:markoteov11@gmail.com">markoteov11@gmail.com</a>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0018 4.77 5.07 5.07 0 0017.91 1S16.73.65 14 2.48a13.38 13.38 0 00-7 0C4.27.65 3.09 1 3.09 1A5.07 5.07 0 003 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 007 18.13V22"/></svg></span>
+          <div>
+            <span class="label">GitHub</span>
+            <a href="https://github.com/markoteov11" target="_blank" rel="noopener">github.com/markoteov11</a>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></span>
+          <div>
+            <span class="label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/marko-teov-546166264/" target="_blank" rel="noopener">Marko Teov</a>
+          </div>
+        </div>
+        <div class="avail-banner">
+          <span class="dot-live"></span> Based in North Macedonia (CET) — open for remote freelance work worldwide.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= FOOTER ============================= -->
+<footer>
+  <div class="container footer-inner">
+    <span>© 2026 Marko Teov. Built with care in North Macedonia.</span>
+    <div class="footer-socials">
+      <a href="https://github.com/markoteov11" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0018 4.77 5.07 5.07 0 0017.91 1S16.73.65 14 2.48a13.38 13.38 0 00-7 0C4.27.65 3.09 1 3.09 1A5.07 5.07 0 003 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 007 18.13V22"/></svg></a>
+      <a href="https://www.linkedin.com/in/marko-teov/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+      <a href="mailto:markoteov11@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 6 10-6"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

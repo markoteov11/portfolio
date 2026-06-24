@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bistro Lumen — Concept Restaurant Website | by Marko Teov</title>
+<meta name="description" content="Bistro Lumen — a concept restaurant website built by Marko Teov to demonstrate responsive design, animated menus, and form validation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="restaurant-style.css">
+</head>
+<body>
+
+<a href="../../index.html" class="backlink">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  Back to Portfolio
+</a>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <span class="brand">Bistro Lumen</span>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#reserve">Reserve</a></li>
+    </ul>
+    <div style="display:flex; align-items:center; gap:16px;">
+      <a href="#reserve" class="btn btn-accent nav-cta">Reserve a Table</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-inner">
+    <span class="eyebrow">Modern Mediterranean · Concept Restaurant</span>
+    <h1>Good food, made <em>simple</em>.</h1>
+    <p>Seasonal, ingredient-led plates in a warm, unfussy room. This page is a concept project — built to demonstrate a complete restaurant website experience, from menu to reservation.</p>
+    <div class="hero-ctas">
+      <a href="#reserve" class="btn btn-accent">Reserve a Table</a>
+      <a href="#menu" class="btn btn-outline">View Menu</a>
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="leaf-visual">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2C8 6 4 9 4 14a8 8 0 0016 0c0-5-4-8-8-12z"/><path d="M12 22V10"/></svg>
+    </div>
+    <div>
+      <span class="eyebrow">Our Story</span>
+      <h2>A small room, built around the menu.</h2>
+      <p>Bistro Lumen started as a simple idea: fewer dishes, done properly, with ingredients that earn their place on the plate. The menu changes with the seasons, the room stays warm year-round.</p>
+      <p>Every detail of this site — from the menu layout to the reservation form below — was built and coded by hand to show what a complete small-business website can look like.</p>
+      <div class="divider"></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="container">
+    <div class="menu-head">
+      <span class="eyebrow">The Menu</span>
+      <h2>Seasonal & simple</h2>
+      <p>A short menu, changed often. Click a category to explore.</p>
+    </div>
+    <div class="menu-tabs" id="menuTabs">
+      <button class="menu-tab active" data-tab="starters">Starters</button>
+      <button class="menu-tab" data-tab="mains">Mains</button>
+      <button class="menu-tab" data-tab="desserts">Desserts</button>
+    </div>
+
+    <div class="menu-panel active" id="starters">
+      <div class="menu-item"><div><h4>Burrata & Heirloom Tomato</h4><p>Basil oil, sourdough crumb, aged balsamic.</p></div><span class="price">€9</span></div>
+      <div class="menu-item"><div><h4>Charred Octopus</h4><p>White bean purée, smoked paprika, lemon.</p></div><span class="price">€13</span></div>
+      <div class="menu-item"><div><h4>Roasted Beet Salad</h4><p>Goat cheese, candied walnuts, sherry vinaigrette.</p></div><span class="price">€8</span></div>
+      <div class="menu-item"><div><h4>Whipped Ricotta Toast</h4><p>Honey, chili flakes, grilled rustic bread.</p></div><span class="price">€7</span></div>
+    </div>
+
+    <div class="menu-panel" id="mains">
+      <div class="menu-item"><div><h4>Pan-Seared Sea Bass</h4><p>Fennel, blood orange, olive crumble.</p></div><span class="price">€22</span></div>
+      <div class="menu-item"><div><h4>Slow-Braised Short Rib</h4><p>Celeriac purée, red wine jus.</p></div><span class="price">€26</span></div>
+      <div class="menu-item"><div><h4>Wild Mushroom Risotto</h4><p>Truffle oil, aged parmesan, chive.</p></div><span class="price">€18</span></div>
+      <div class="menu-item"><div><h4>Grilled Lamb Cutlets</h4><p>Charred greens, mint yogurt, sumac.</p></div><span class="price">€24</span></div>
+    </div>
+
+    <div class="menu-panel" id="desserts">
+      <div class="menu-item"><div><h4>Basque Burnt Cheesecake</h4><p>Berry compote, lightly torched top.</p></div><span class="price">€7</span></div>
+      <div class="menu-item"><div><h4>Dark Chocolate Tart</h4><p>Sea salt, espresso crumb, crème fraîche.</p></div><span class="price">€8</span></div>
+      <div class="menu-item"><div><h4>Citrus Olive Oil Cake</h4><p>Candied orange, mascarpone.</p></div><span class="price">€6</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reserve" id="reserve">
+  <div class="container reserve-grid">
+    <div>
+      <span class="eyebrow">Reservations</span>
+      <h2>Book a table</h2>
+      <p>Reservations are recommended on weekends. For larger groups, just leave a note in the form.</p>
+
+      <div class="info-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div><span class="label">Hours</span>Tue–Sun, 6:00 PM – 11:00 PM</div>
+      </div>
+      <div class="info-line">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><span class="label">Location</span>12 Lantern Street (concept address)</div>
+      </div>
+    </div>
+
+    <form class="res-form" id="reserveForm" novalidate>
+      <div class="field-row">
+        <div class="field" data-field="name">
+          <label for="rName">Full Name</label>
+          <input type="text" id="rName" required>
+          <span class="error-msg">Please enter your name.</span>
+        </div>
+        <div class="field" data-field="email">
+          <label for="rEmail">Email</label>
+          <input type="email" id="rEmail" required>
+          <span class="error-msg">Please enter a valid email.</span>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field" data-field="date">
+          <label for="rDate">Date</label>
+          <input type="date" id="rDate" required>
+          <span class="error-msg">Please choose a valid (future) date.</span>
+        </div>
+        <div class="field" data-field="time">
+          <label for="rTime">Time</label>
+          <select id="rTime" required>
+            <option value="">Select a time</option>
+            <option>18:00</option><option>18:30</option><option>19:00</option>
+            <option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option>
+          </select>
+          <span class="error-msg">Please select a time.</span>
+        </div>
+      </div>
+      <div class="field" data-field="guests">
+        <label for="rGuests">Number of Guests</label>
+        <input type="number" id="rGuests" min="1" max="20" value="2" required>
+      </div>
+      <div class="field">
+        <label for="rNotes">Notes (optional)</label>
+        <textarea id="rNotes" rows="3" placeholder="Allergies, special occasions, large group details..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-accent" style="width:100%;">Confirm Reservation</button>
+      <div class="res-status" id="resStatus"></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <span>Bistro Lumen — a concept project by <a href="index.html">Marko Teov</a></span>
+    <span>Demo only — no real reservations are processed.</span>
+  </div>
+</footer>
+
+<script src="restaurant-script.js"></script>
+</body>
+</html>

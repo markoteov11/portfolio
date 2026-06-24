@@ -1,0 +1,18 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories (VS Code, Sublime, etc.)
+.vscode/
+.idea/
+
+# Local build artifacts (if you happen to use any)
+dist/
+build/
+out/
+
+# Log files
+*.log
+
+# Sensitive info (Always ignore this!)
+.env
